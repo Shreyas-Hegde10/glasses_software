@@ -1,0 +1,8 @@
+{
+  "name": "Memento",
+  "description": "A stylish onboarding experience that captures your photo and name, then generates a personalized AI dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
